@@ -1,0 +1,148 @@
+@import "tailwindcss";
+
+:root {
+  --bg-void: #03050a;
+  --bg-charcoal: #0a0e16;
+  --bg-navy: #0b1426;
+  --gold-bright: #f7e3a1;
+  --gold-primary: #d4af37;
+  --gold-deep: #9c7922;
+  --ivory: #f6f2e8;
+  --champagne: #cbbd9b;
+}
+
+@layer base {
+  html,
+  body {
+    background-color: var(--bg-void);
+    color: var(--ivory);
+    font-family: var(--font-sans), system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+
+  ::selection {
+    background: rgba(212, 175, 55, 0.35);
+    color: #fff;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display), Georgia, serif;
+}
+
+.font-editorial {
+  font-family: var(--font-serif), Georgia, serif;
+}
+
+.font-mono-tech {
+  font-family: var(--font-mono), monospace;
+}
+
+/* Metallic gold text gradient */
+.text-gold-metallic {
+  background: linear-gradient(
+    135deg,
+    #b68c28 0%,
+    #f6e29c 32%,
+    #d4af37 55%,
+    #fff1be 78%,
+    #9f7820 100%
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Subtle architectural grid overlay */
+.defence-grid {
+  background-image:
+    linear-gradient(rgba(212, 175, 55, 0.045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(212, 175, 55, 0.045) 1px, transparent 1px);
+  background-size: 64px 64px;
+}
+
+/* Luxurious red silk ribbon surface */
+.silk-ribbon {
+  background:
+    linear-gradient(
+      180deg,
+      rgba(255, 215, 130, 0.96) 0px,
+      rgba(212, 175, 55, 0.95) 2px,
+      rgba(120, 82, 16, 0.9) 3.5px,
+      #6a0916 5px,
+      #9d1225 24%,
+      #c61f35 46%,
+      #e03349 51%,
+      #a81428 57%,
+      #7c0b1a 82%,
+      #520610 calc(100% - 5px),
+      rgba(120, 82, 16, 0.9) calc(100% - 3.5px),
+      rgba(212, 175, 55, 0.95) calc(100% - 2px),
+      rgba(255, 224, 148, 0.98) 100%
+    );
+  box-shadow:
+    0 18px 42px rgba(0, 0, 0, 0.72),
+    0 4px 16px rgba(180, 20, 42, 0.28),
+    inset 0 6px 12px rgba(255, 190, 195, 0.14),
+    inset 0 -6px 12px rgba(25, 0, 5, 0.45);
+}
+
+.silk-shimmer {
+  background: linear-gradient(
+    105deg,
+    transparent 20%,
+    rgba(255, 240, 210, 0.16) 46%,
+    rgba(255, 250, 235, 0.28) 50%,
+    rgba(255, 240, 210, 0.14) 54%,
+    transparent 80%
+  );
+  animation: ribbon-sheen 6.5s ease-in-out infinite;
+}
+
+@keyframes ribbon-sheen {
+  0%,
+  100% {
+    transform: translateX(-60%);
+    opacity: 0.35;
+  }
+  50% {
+    transform: translateX(60%);
+    opacity: 0.85;
+  }
+}
+
+/* Brushed metallic gold button sheen */
+.gold-cta {
+  background: linear-gradient(
+    135deg,
+    #8c6719 0%,
+    #d4af37 28%,
+    #f6e19a 52%,
+    #c89e2c 76%,
+    #8c6719 100%
+  );
+  background-size: 200% 200%;
+  transition:
+    background-position 0.55s ease,
+    transform 0.25s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.35s ease;
+  box-shadow:
+    0 10px 34px rgba(212, 175, 55, 0.28),
+    inset 0 1px 1px rgba(255, 252, 230, 0.7),
+    inset 0 -2px 4px rgba(85, 58, 8, 0.55);
+}
+
+.gold-cta:hover:not(:disabled) {
+  background-position: 100% 50%;
+  box-shadow:
+    0 14px 44px rgba(212, 175, 55, 0.44),
+    inset 0 1px 1px rgba(255, 252, 230, 0.85),
+    inset 0 -2px 4px rgba(85, 58, 8, 0.55);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .silk-shimmer {
+    animation: none;
+  }
+}

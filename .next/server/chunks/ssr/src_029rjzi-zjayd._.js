@@ -1,0 +1,3 @@
+module.exports=[(()=>{"use strict";return[60168,a=>{var b=a.i(7997),c=a.i(72400);a.s(["default",0,function(){return(0,b.jsx)(c.InaugurationStage,{})}])},20037,a=>{let b=(0,a.i(11857).registerClientReference)(function(){throw Error("Attempted to call InaugurationStage() from the server but InaugurationStage is on the client. It's not possible to invoke a client function from the server, it can only be rendered as a Component or passed to props of a Client Component.")},"[project]/src/components/InaugurationStage.tsx","InaugurationStage");a.s(["InaugurationStage",0,b])},72400,a=>{var b=a.i(20037);a.n(b)}]})(),28004,function(a){a.n(a.i(60168))}];
+
+//# sourceMappingURL=src_029rjzi-zjayd._.js.map
